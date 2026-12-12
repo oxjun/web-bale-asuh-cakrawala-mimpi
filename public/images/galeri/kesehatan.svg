@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
+  <defs>
+    <linearGradient id="bgSehat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#236854"/>
+      <stop offset="100%" stop-color="#174437"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#bgSehat)"/>
+  <circle cx="84" cy="60" r="52" fill="#E8A33D" opacity="0.16"/>
+  <circle cx="325" cy="185" r="70" fill="#45B894" opacity="0.16"/>
+  <!-- Perisai Kesehatan -->
+  <path d="M200 36 L264 60 L264 118 C264 160 234 190 200 204 C166 190 136 160 136 118 L136 60 Z" fill="#FBF8F3"/>
+  <path d="M200 48 L252 68 L252 116 C252 151 227 177 200 190 C173 177 148 151 148 116 L148 68 Z" fill="#E8A33D" opacity="0.22"/>
+  <!-- Palang Medis & Detak Jantung -->
+  <rect x="190" y="76" width="20" height="64" rx="5" fill="#1F5C4A"/>
+  <rect x="168" y="98" width="64" height="20" rx="5" fill="#1F5C4A"/>
+  <polyline points="154,148 178,148 188,134 200,162 212,140 222,148 246,148" fill="none" stroke="#E8A33D" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
